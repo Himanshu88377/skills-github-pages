@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog! 
-##Learning about `Github Pages`
+#Learning about `Github Pages`
 ---
