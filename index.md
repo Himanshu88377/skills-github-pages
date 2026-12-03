@@ -1,4 +1,3 @@
 ---
-title: Welcome to my blog!
-Learning about `Github Pages`
+title: Welcome to my blog! Learning about `Github Pages`
 ---
